@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Name Selector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Random Name Selector</h1>
+      <div class="input-area">
+        <label for="namesInput" class="input-label">
+          <span class="input-icon">📝</span>
+          Enter names (one per line):
+        </label>
+        <textarea id="namesInput" placeholder="e.g. Alice\nBob\nCharlie"></textarea>
+      </div>
+      <div class="button-row">
+        <button id="selectBtn">Select Random Name</button>
+        <button id="resetBtn" style="display:none;">Reset</button>
+      </div>
+      <div id="loaderBox" class="loader-box" style="display:none;"></div>
+      <!-- Modal Popup for Result -->
+      <div id="resultModal" class="modal" style="display:none;">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+          <button class="modal-close" id="closeModalBtn" title="Close">&times;</button>
+          <div id="resultArea" class="result"></div>
+        </div>
+      </div>
+      <canvas id="confettiCanvas"></canvas>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
